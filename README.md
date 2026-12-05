@@ -2,9 +2,11 @@
 
 ## MyAI
 
-Install the local coding agent on an Apple Silicon Mac, then choose a model and set up its services.
+On an Apple Silicon Mac, trust the MyAI formula if your Homebrew version requires it,
+then install the command and set up the model and services.
 
 ```console
+brew trust --formula carlbomsdata/tap/myai
 brew install carlbomsdata/tap/myai
 myai install
 ```
