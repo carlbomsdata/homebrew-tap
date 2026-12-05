@@ -1,4 +1,17 @@
-# WinQuick Homebrew tap
+# Carlboms Data Homebrew tap
+
+## MyAI
+
+Install the local coding agent on an Apple Silicon Mac, then choose a model and set up its services.
+
+```console
+brew install carlbomsdata/tap/myai
+myai install
+```
+
+[MyAI documentation](https://github.com/carlbomsdata/myai#installation)
+
+## WinQuick
 
 ```console
 brew install carlbomsdata/tap/winquick
